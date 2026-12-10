@@ -65,7 +65,7 @@ function Dashboard() {
               <CardDescription>{proximos?.length ?? 0} agendamentos previstos</CardDescription>
             </div>
             <Button asChild variant="ghost" size="sm">
-              <Link to="/app/agenda-dia">Ver agenda completa <ArrowRight className="ml-1 h-4 w-4" /></Link>
+              <Link to="/app/agenda-dia" search={{ data: "", abrir: undefined }}>Ver agenda completa <ArrowRight className="ml-1 h-4 w-4" /></Link>
             </Button>
           </CardHeader>
           <CardContent>
@@ -100,7 +100,7 @@ function Dashboard() {
             <Button asChild className="w-full"><Link to="/app/agendar">Agendar consulta</Link></Button>
             <div className="grid grid-cols-2 gap-2 pt-2">
               <Button asChild variant="outline" size="sm"><Link to="/app/pacientes"><Users className="mr-1 h-4 w-4"/>Pacientes</Link></Button>
-              <Button asChild variant="outline" size="sm"><Link to="/app/agendas"><Building2 className="mr-1 h-4 w-4"/>Agendas</Link></Button>
+              <Button asChild variant="outline" size="sm"><Link to="/app/agendas" search={{ profissional: "" }}><Building2 className="mr-1 h-4 w-4"/>Agendas</Link></Button>
             </div>
           </CardContent>
         </Card>
